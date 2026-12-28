@@ -142,7 +142,7 @@ const jsonLd = [
   <section style="border-top:1px solid var(--color-divider)">
     <div style="max-width:1080px;margin:0 auto;padding:var(--space-8) var(--space-6)">
       <h2 style="font-size:34px;font-weight:400;margin:0 0 var(--space-4)">Яку групу ФОП обрати для оптової торгівлі</h2>
-      <p style="max-width:62ch;color:var(--color-neutral-800);text-align:justify;margin:0 0 var(--space-6)">Оптом можна торгувати і на 2, і на 3 групі єдиного податку. Вибір залежить від обороту, кількості працівників і того, чи потрібен вашим покупцям ПДВ.</p>
+      <p style="max-width:62ch;color:var(--color-neutral-800);text-align:justify;margin:0 0 var(--space-6)">Оптом можна торгувати і на 2, і на 3 групі єдиного податку. Вибір залежить від обороту та кількості працівників.</p>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--space-4)">
         <div class="card">
           <span class="card-kicker">2 група</span>
@@ -151,13 +151,8 @@ const jsonLd = [
         </div>
         <div class="card">
           <span class="card-kicker">3 група, 5%</span>
-          <span class="card-title">Більший ліміт, без ПДВ</span>
+          <span class="card-title">Більший ліміт</span>
           <p class="card-body">Податок 5% від доходу, ліміт у 2026 році 10 091 049 грн, кількість працівників не обмежена.</p>
-        </div>
-        <div class="card">
-          <span class="card-kicker">3 група, 3% + ПДВ</span>
-          <span class="card-title">Коли покупцям потрібен ПДВ</span>
-          <p class="card-body">Якщо ваші покупці працюють з ПДВ і хочуть податковий кредит, можна зареєструватися платником ПДВ. Тоді додається облік ПДВ і щомісячна звітність.</p>
         </div>
       </div>
       <p style="max-width:62ch;color:var(--color-neutral-800);text-align:justify;margin:var(--space-6) 0 0">Оптова торгівля підакцизними товарами (алкоголь, тютюн, пальне) на єдиному податку заборонена. Що буде, якщо перевищити ліміт, читайте в статті <a href="/blog/limit-dokhodu/">«Ліміт доходу ФОП»</a>. Допоможу порахувати, яка група вигідніша саме для вас, ще до реєстрації.</p>
@@ -210,7 +205,7 @@ const jsonLd = [
   <section style="border-top:1px solid var(--color-divider)">
     <div style="max-width:1080px;margin:0 auto;padding:var(--space-8) var(--space-6)">
       <h2 style="font-size:34px;font-weight:400;margin:0 0 var(--space-4)">Вартість</h2>
-      <p style="max-width:56ch;color:var(--color-neutral-800);text-align:justify">Бухгалтерський супровід ФОП: <strong>2000 грн на місяць</strong> для ФОП без найманих працівників і <strong>+500 грн</strong> за кожного працівника. Наприклад, оптовий склад із двома працівниками обійдеться в 3000 грн на місяць. Якщо накладних щомісяця дуже багато або ви працюєте з ПДВ, точну вартість назву після короткої розмови. Оплата щомісяця, без довгих контрактів. Що входить у супровід, дивіться на сторінці <a href="/taryfy/">«Тарифи»</a>.</p>
+      <p style="max-width:56ch;color:var(--color-neutral-800);text-align:justify">Бухгалтерський супровід ФОП: <strong>2000 грн на місяць</strong> для ФОП без найманих працівників і <strong>+500 грн</strong> за кожного працівника. Наприклад, оптовий склад із двома працівниками обійдеться в 3000 грн на місяць. Якщо накладних щомісяця дуже багато, точну вартість назву після короткої розмови. Оплата щомісяця, без довгих контрактів. Що входить у супровід, дивіться на сторінці <a href="/taryfy/">«Тарифи»</a>.</p>
     </div>
   </section>
 
@@ -253,11 +248,8 @@ const jsonLd = [
       <h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Чи потрібен ПРРО, якщо покупці платять на рахунок?</h3>
       <p style="margin:0 0 var(--space-6);color:var(--color-neutral-800)">Якщо покупець переказує гроші зі свого банківського рахунку на ваш рахунок за IBAN-реквізитами, чек не потрібен. Для готівки, оплати карткою чи через платіжні сервіси потрібен ПРРО.</p>
 
-      <h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Мої покупці хочуть ПДВ. Що робити?</h3>
-      <p style="margin:0 0 var(--space-6);color:var(--color-neutral-800)">На 3 групі можна обрати ставку 3% і зареєструватися платником ПДВ. Тоді покупці отримують податковий кредит, а у вас з'являються податкові накладні й щомісячна декларація з ПДВ. Порахую, чи це вигідно саме вам.</p>
-
       <h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Скільки коштує бухгалтер для оптової торгівлі?</h3>
-      <p style="margin:0 0 var(--space-6);color:var(--color-neutral-800)">2000 грн на місяць плюс 500 грн за кожного найманого працівника. При великому обсязі накладних або роботі з ПДВ вартість назву після короткої розмови.</p>
+      <p style="margin:0 0 var(--space-6);color:var(--color-neutral-800)">2000 грн на місяць плюс 500 грн за кожного найманого працівника. При великому обсязі накладних вартість назву після короткої розмови.</p>
 
       <h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Чи допоможете навести порядок у минулих періодах?</h3>
       <p style="margin:0;color:var(--color-neutral-800)">Так: відновлю накладні та звірки, перевірю декларації за минулі періоди і за потреби подам уточнюючі.</p>
