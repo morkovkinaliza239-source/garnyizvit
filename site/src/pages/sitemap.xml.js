@@ -11,6 +11,7 @@ export async function GET(context) {
     '/kontakty/',
     '/buhgalter-dlya-kavyarni/',
     '/buhgalter-dlya-optovoyi-torgivli/',
+    '/richnyi-zvit-fop/',
     '/oferta/',
     '/pryvatnist/',
   ];

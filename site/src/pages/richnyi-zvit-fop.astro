@@ -1,0 +1,250 @@
+---
+import Base from '../layouts/Base.astro';
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Декларація ФОП за 2026 рік з перевіркою кабінету платника",
+    "url": "https://garnyizvit.org.ua/richnyi-zvit-fop/",
+    "areaServed": {
+      "@type": "Country",
+      "name": "Україна"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "3000",
+      "priceCurrency": "UAH"
+    },
+    "provider": {
+      "@type": "Organization",
+      "name": "Гарний Звіт",
+      "url": "https://garnyizvit.org.ua/",
+      "telephone": "+380930185887"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Головна",
+        "item": "https://garnyizvit.org.ua/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Послуги",
+        "item": "https://garnyizvit.org.ua/poslugy/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Декларація 2026",
+        "item": "https://garnyizvit.org.ua/richnyi-zvit-fop/"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Коли подати декларацію за 2026 рік?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ФОП 1 і 2 груп подають декларацію до 1 березня 2027 року, а ФОП 3 групи — до 9 лютого 2027 року."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Для яких сфер ви готуєте декларацію за 2026 рік?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Торгівля, харчування, автобізнес, краса і спорт, будівництво, IT та маркетинг, виробництво, освіта й послуги. Готуємо декларації для ФОП 1, 2 і 3 груп."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Чи потрібна окрема декларація з ЄСВ за 2026 рік?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Зазвичай ні: ЄСВ за себе показують у додатку до декларації платника єдиного податку."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Чи потрібно звітувати, якщо доходу не було?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Так, декларацію платника єдиного податку подають і за рік без доходу."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Скільки коштує декларація за 2026 рік?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Декларація за 2026 рік з перевіркою кабінету платника податків коштує 3000 грн."
+        }
+      }
+    ]
+  }
+];
+---
+<Base title="Декларація 2026 для ФОП 1, 2 і 3 групи за 3000 грн" description="Звіт ФОП за 2026 рік: магазин одягу, кафе, СТО, салон краси. Декларація 1, 2 і 3 групи з перевіркою кабінету за 3000 грн. Напишіть у Telegram.">
+<script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)}></script>
+<main>
+  <section style="max-width:1080px;margin:0 auto;padding:var(--space-8) var(--space-6)">
+    <p style="font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:var(--space-4)">ФОП 1, 2 і 3 групи</p>
+    <h1 style="font-size:clamp(34px,4.6vw,54px);font-weight:400;line-height:1.08;margin:0 0 var(--space-4);max-width:24ch">Декларація ФОП 2026</h1>
+    <p style="font-size:17px;line-height:1.65;max-width:58ch;color:var(--color-neutral-800)">Звітність ФОП 2026 під ключ: готуємо й подаємо в податкову річну декларацію за 2026 рік для ФОП 1, 2 і 3 груп у торгівлі, харчуванні, послугах, будівництві, IT та виробництві. Ви надсилаєте виписки та звіти, а ми рахуємо дохід, заповнюємо декларацію й перевіряємо квитанцію та ваш кабінет платника податків.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:var(--space-2);margin-top:var(--space-6)">
+      <a class="btn btn-primary" href="https://t.me/+380930185887" target="_blank" rel="noreferrer">Написати в Telegram</a>
+      <a class="btn btn-secondary" href="viber://chat?number=%2B380930185887">Написати у Viber</a>
+      <a class="btn btn-secondary" href="tel:+380930185887">+38 (093) 018-58-87</a>
+    </div>
+  </section>
+
+  <section style="border-top:1px solid var(--color-divider)">
+    <div style="max-width:1080px;margin:0 auto;padding:var(--space-8) var(--space-6)">
+      <h2 style="font-size:34px;font-weight:400;margin:0 0 var(--space-6)">Для кого декларація 2026</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--space-4)">
+        <div class="card">
+          <span class="card-title">Торгівля та e-commerce</span>
+          <p class="card-body">Магазини одягу, продуктів, електроніки, косметики, квітів, зоотоварів, дитячих товарів, шоуруми, продажі на Prom, Rozetka та OLX, дропшипінг, оптові склади.</p>
+        </div>
+        <div class="card">
+          <span class="card-title">Ресторанний бізнес та харчування</span>
+          <p class="card-body">Кафе, кав'ярні, ресторани, бари, пекарні, піцерії, суші-бари, фастфуд, доставка їжі, фудтраки.</p>
+        </div>
+        <div class="card">
+          <span class="card-title">Автобізнес та транспорт</span>
+          <p class="card-body">СТО, автомийки, шиномонтаж, автодетейлінг, продаж запчастин, вантажні перевезення, таксопарки, кур'єрські служби, оренда авто.</p>
+        </div>
+        <div class="card">
+          <span class="card-title">Краса, здоров'я та спорт</span>
+          <p class="card-body">Салони краси, барбершопи, косметологія, медичні центри, стоматології, фітнес-клуби, SPA, масажні кабінети.</p>
+        </div>
+        <div class="card">
+          <span class="card-title">Будівництво та ремонт</span>
+          <p class="card-body">Генеральні підрядники, субпідрядники, ремонтні бригади, монтажні роботи, дизайн інтер'єрів, торгівля будматеріалами, проєктування.</p>
+        </div>
+        <div class="card">
+          <span class="card-title">IT, Digital та маркетинг</span>
+          <p class="card-body">IT-компанії, розробка ПЗ, таргетологи, SMM, рекламні агенції, веб-студії, SEO, блогери, інфлюенсери.</p>
+        </div>
+        <div class="card">
+          <span class="card-title">Виробництво та майстерні</span>
+          <p class="card-body">Меблеві цехи, швейне виробництво, харчова промисловість, металоконструкції, типографії, поліграфія, крафтові виробництва.</p>
+        </div>
+        <div class="card">
+          <span class="card-title">Освіта та сфера послуг</span>
+          <p class="card-body">Освітні послуги та інші послуги для людей і бізнесу.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="border-top:1px solid var(--color-divider)">
+    <div style="max-width:1080px;margin:0 auto;padding:var(--space-8) var(--space-6)">
+      <h2 style="font-size:34px;font-weight:400;margin:0 0 var(--space-6)">Звіт ФОП за 2026 рік для вашого бізнесу</h2>
+      <h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Звіт ФОП: магазин одягу</h3>
+      <p style="margin:0 0 var(--space-6);max-width:62ch;color:var(--color-neutral-800)">ФОП 2 групи з магазином одягу звітує раз на рік, а 3 групи — щокварталу. Перед декларацією звіряємо чеки ПРРО, оплати карткою, післяплату та повернення товару.</p>
+      <h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Звіт ФОП: продуктовий магазин, косметика, квіти, зоотовари</h3>
+      <p style="margin:0 0 var(--space-6);max-width:62ch;color:var(--color-neutral-800)">Для роздрібної торгівлі рахуємо всю виручку: готівку, термінал і перекази. Надходження звіряємо з чеками.</p>
+      <h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Звіт ФОП: кафе, кав'ярня, доставка їжі</h3>
+      <p style="margin:0 0 var(--space-6);max-width:62ch;color:var(--color-neutral-800)">У харчуванні звіряємо чеки, термінал і виплати служб доставки. Дохід показуємо повною сумою, а не після комісії.</p>
+      <h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Звіт ФОП: СТО, салон краси, будівельні та ІТ-послуги</h3>
+      <p style="margin:0 0 var(--space-6);max-width:62ch;color:var(--color-neutral-800)">Для послуг перевіряємо, за що й як заплатив клієнт. Окремо дивимось, чи відповідають КВЕДи вашій роботі.</p>
+      <p style="max-width:62ch;color:var(--color-neutral-800);margin:0">Маєте інший бізнес? <a href="https://t.me/+380930185887" target="_blank" rel="noreferrer">Напишіть у Telegram</a> свою групу й вид діяльності.</p>
+    </div>
+  </section>
+
+  <section style="border-top:1px solid var(--color-divider)">
+    <div style="max-width:1080px;margin:0 auto;padding:var(--space-8) var(--space-6)">
+      <h2 style="font-size:34px;font-weight:400;margin:0 0 var(--space-6)">Декларація єдиного податку 2026</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--space-4)">
+        <div class="card">
+          <span class="card-kicker">Звітність ФОП 1 група · до 1 березня 2027</span>
+          <span class="card-title">Декларація ФОП 1 групи 2026</span>
+          <p class="card-body">Річна декларація за 2026 рік із додатком про ЄСВ за себе.</p>
+        </div>
+        <div class="card">
+          <span class="card-kicker">Звітність ФОП 2 група · до 1 березня 2027</span>
+          <span class="card-title">Декларація ФОП 2 групи 2026</span>
+          <p class="card-body">Річна декларація за 2026 рік із додатком про ЄСВ за себе.</p>
+        </div>
+        <div class="card">
+          <span class="card-kicker">Звітність ФОП 3 група · до 9 лютого 2027</span>
+          <span class="card-title">Декларація ФОП 3 групи 2026</span>
+          <p class="card-body">Декларація за 2026 рік із додатком про ЄСВ за себе.</p>
+        </div>
+        <div class="card">
+          <span class="card-kicker">Є працівники · до 9 лютого 2027</span>
+          <span class="card-title">Податковий розрахунок</span>
+          <p class="card-body">Квартальний звіт про доходи працівників за IV квартал 2026 року.</p>
+        </div>
+      </div>
+      <p style="max-width:62ch;color:var(--color-neutral-800);margin:var(--space-6) 0 0"><strong>Декларація за 2026 рік — 3000 грн.</strong> Перевірка кабінету платника податків входить у вартість.</p>
+      <p style="max-width:62ch;color:var(--color-neutral-800);margin:var(--space-6) 0 0">Єдиний податок і збір 3 групи за IV квартал сплачують до 19 лютого 2027 року. ЄСВ — до 19 січня.</p>
+    </div>
+  </section>
+
+  <section style="border-top:1px solid var(--color-divider)">
+    <div style="max-width:1080px;margin:0 auto;padding:var(--space-8) var(--space-6)">
+      <h2 style="font-size:34px;font-weight:400;margin:0 0 var(--space-6)">Перевірка кабінету платника податків</h2>
+      <ul style="max-width:62ch;color:var(--color-neutral-800);line-height:1.8">
+        <li>борги й переплати з податків та ЄСВ;</li>
+        <li>подані раніше декларації та квитанції про прийняття;</li>
+        <li>реєстраційні дані ФОП і КВЕДи;</li>
+        <li>листи й повідомлення від податкової.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section style="border-top:1px solid var(--color-divider)">
+    <div style="max-width:1080px;margin:0 auto;padding:var(--space-8) var(--space-6)">
+      <h2 style="font-size:34px;font-weight:400;margin:0 0 var(--space-6)">Що надіслати для декларації</h2>
+      <ul style="max-width:62ch;color:var(--color-neutral-800);line-height:1.8">
+        <li>виписки з банківських рахунків за 2026 рік;</li>
+        <li>звіти ПРРО;</li>
+        <li>звіти платіжних сервісів, маркетплейсів і служб доставки, якщо вони є;</li>
+        <li>квитанції про сплату податків і ЄСВ;</li>
+        <li>доступ для подання декларації й перевірки кабінету: домовимось про КЕП.</li>
+      </ul>
+      <p style="max-width:62ch;color:var(--color-neutral-800);margin:var(--space-6) 0 0">Не чекайте лютого: якщо є розбіжності в доходах, на їх перевірку потрібен час. <a href="https://t.me/+380930185887" target="_blank" rel="noreferrer">Напишіть нам зараз</a>.</p>
+    </div>
+  </section>
+
+  <section style="border-top:1px solid var(--color-divider)">
+    <div style="max-width:1080px;margin:0 auto;padding:var(--space-8) var(--space-6)">
+      <h2 style="font-size:34px;font-weight:400;margin:0 0 var(--space-6)">Питання й відповіді</h2>
+      <h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Коли подати декларацію за 2026 рік?</h3>
+      <p style="margin:0 0 var(--space-6);max-width:62ch;color:var(--color-neutral-800)">ФОП 1 і 2 груп подають декларацію до 1 березня 2027 року, а ФОП 3 групи — до 9 лютого 2027 року.</p>
+      <h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Для яких сфер ви готуєте декларацію за 2026 рік?</h3>
+      <p style="margin:0 0 var(--space-6);max-width:62ch;color:var(--color-neutral-800)">Торгівля, харчування, автобізнес, краса і спорт, будівництво, IT та маркетинг, виробництво, освіта й послуги. Готуємо декларації для ФОП 1, 2 і 3 груп.</p>
+      <h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Чи потрібна окрема декларація з ЄСВ за 2026 рік?</h3>
+      <p style="margin:0 0 var(--space-6);max-width:62ch;color:var(--color-neutral-800)">Зазвичай ні: ЄСВ за себе показують у додатку до декларації платника єдиного податку.</p>
+      <h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Чи потрібно звітувати, якщо доходу не було?</h3>
+      <p style="margin:0 0 var(--space-6);max-width:62ch;color:var(--color-neutral-800)">Так, декларацію платника єдиного податку подають і за рік без доходу.</p>
+      <h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Скільки коштує декларація за 2026 рік?</h3>
+      <p style="margin:0 0 var(--space-6);max-width:62ch;color:var(--color-neutral-800)">Декларація за 2026 рік з перевіркою кабінету платника податків коштує 3000 грн.</p>
+    </div>
+  </section>
+
+  <section style="border-top:1px solid var(--color-divider)">
+    <div style="max-width:1080px;margin:0 auto;padding:var(--space-8) var(--space-6)">
+      <h2 style="font-size:34px;font-weight:400;margin:0 0 var(--space-6)">Подати декларацію ФОП разом із нами</h2>
+      <p style="max-width:58ch;color:var(--color-neutral-800);margin:0">Напишіть групу ФОП і чим займаєтесь. Скажемо, які документи надіслати.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:var(--space-2);margin-top:var(--space-6)">
+      <a class="btn btn-primary" href="https://t.me/+380930185887" target="_blank" rel="noreferrer">Написати в Telegram</a>
+      <a class="btn btn-secondary" href="viber://chat?number=%2B380930185887">Написати у Viber</a>
+      <a class="btn btn-secondary" href="tel:+380930185887">+38 (093) 018-58-87</a>
+    </div>
+    </div>
+  </section>
+</main>
+</Base>
