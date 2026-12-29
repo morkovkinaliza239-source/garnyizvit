@@ -23,10 +23,10 @@ const jsonLd = [
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "Коли подавати декларацію ФОП 3 групи за 2026 рік?",
+        "name": "Коли подавати декларацію ФОП 3 група за 2026 рік?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "До 9 лютого 2027 року, за IV квартал."
+          "text": "Декларацію за 2026 рік треба подати до 9 лютого 2027 року включно. Це сорок календарних днів після закінчення четвертого кварталу. Єдиний податок і військовий збір сплачують пізніше, до 19 лютого. Не відкладайте на останній день, щоб устигнути отримати квитанцію та за потреби виправити помилку."
         }
       },
       {
@@ -34,15 +34,23 @@ const jsonLd = [
         "name": "Чи подають окрему річну декларацію?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Ні. Декларація за IV квартал показує дохід за весь рік."
+          "text": "Ні, окремої форми за рік для третьої групи немає. Річною є декларація за четвертий квартал: у ній показують дохід з першого січня по тридцять перше грудня наростаючим підсумком. У кабінеті це форма F0103309 з періодом «рік». До неї додають відомості про єдиний внесок за себе."
         }
       },
       {
         "@type": "Question",
-        "name": "Що робити, якщо пропустили квартал?",
+        "name": "Що означає наростаючий підсумок?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Напишіть нам. Перевіримо кабінет і квитанції та підкажемо порядок дій."
+          "text": "У кожній наступній декларації показують дохід з початку року, а не за один квартал. Так само рахують і податки. Щоб знайти суму до сплати за четвертий квартал, від податку за рік віднімають податок, уже нарахований за дев’ять місяців. Тому помилка в попередньому кварталі впливає на річну суму."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Які податки сплачує ФОП 3 групи?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ФОП третьої групи без ПДВ сплачує 5% єдиного податку та 1% військового збору від доходу. Обидва платежі сплачують щокварталу, протягом десяти днів після граничного строку декларації. Окремо щокварталу платять єдиний соціальний внесок за себе, навіть якщо доходу в цьому періоді не було."
         }
       },
       {
@@ -50,105 +58,146 @@ const jsonLd = [
         "name": "Чи потрібен звіт, якщо доходу не було?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Так. Нульову декларацію теж треба подати."
+          "text": "Так, декларацію треба подати навіть без доходу. Якщо в попередніх кварталах доходу теж не було, у ній будуть нулі, але відомості про єдиний внесок за себе все одно показують. Перед поданням перевірте кабінет платника: там видно борги, переплати та квитанції за вже подані декларації."
         }
       },
       {
         "@type": "Question",
-        "name": "Чи можна подати звіт раніше крайньої дати?",
+        "name": "Що буде, якщо подати звіт із запізненням?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Так. Подати можна одразу після закінчення кварталу. Тоді залишається час перевірити квитанцію та за потреби виправити помилку до завершення строку."
+          "text": "За неподання або несвоєчасне подання декларації передбачений штраф 340 грн за пунктом 120.1 Податкового кодексу. Якщо таке порушення повториться протягом року, штраф становить 1020 грн. За прострочену сплату податку є окремі санкції, тому перевіряйте і строк подання, і строк оплати."
         }
       },
       {
         "@type": "Question",
-        "name": "Скільки коштує звіт ФОП 3 групи?",
+        "name": "Скільки коштує річний звіт ФОП 3 група?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "3000 грн разом із перевіркою кабінету платника податків."
+          "text": "Підготовка та подання декларації за 2026 рік коштує 3000 грн. У цю суму входить перевірка кабінету платника податків: борги, переплати, раніше подані декларації та листи від податкової. Напишіть, чим ви займаєтесь і скільки маєте рахунків, а ми скажемо, які документи надіслати."
         }
       }
     ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Декларація ФОП 3 група: річний звіт за 2026 рік",
+    "inLanguage": "uk",
+    "datePublished": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "author": {
+      "@type": "Person",
+      "name": "Морковкіна Єлизавета Олегівна",
+      "jobTitle": "Головний редактор"
+    },
+    "mainEntityOfPage": "https://garnyizvit.org.ua/zvit-fop-3-grupy/"
   }
 ];
 ---
-<Base title="Звіт ФОП 3 групи за 2026 рік: декларація за 3000 грн" description="Декларація ФОП 3 групи за IV квартал і весь 2026 рік: перевіримо дохід, податки та кабінет. 3000 грн. Напишіть у Telegram.">
+<Base title="Декларація ФОП 3 група 2026: річний звіт за 3000 грн" description="Річний звіт ФОП 3 група 2026: порахуємо дохід, 5% і 1% наростаючим підсумком, подамо декларацію. 3000 грн. Напишіть нам.">
 <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)}></script>
 <main>
+<div class="zv-layout">
+  <div class="zv-content">
   <section style="max-width:1080px;margin:0 auto;padding:var(--space-8) var(--space-6)">
+    <div style="margin:0 0 var(--space-6);padding:0 0 var(--space-4);border-bottom:1px solid var(--color-divider);font-size:15px;line-height:1.6">
+      <p style="margin:0"><strong>Автор статті: Морковкіна Єлизавета Олегівна</strong>, головний редактор</p>
+      <p style="margin:0;color:var(--color-neutral-600)">Магістр КНЕУ, облік і аудит · 15 років практики</p>
+    </div>
     <p style="font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:var(--color-accent-700);margin-bottom:var(--space-4)">ФОП 3 група · всі сфери</p>
     <h1 style="font-size:clamp(34px,4.6vw,54px);font-weight:400;line-height:1.15;margin:0 0 var(--space-4)"><mark style="background:#ffe600;color:#111;padding:2px 8px;-webkit-box-decoration-break:clone;box-decoration-break:clone">Подамо звіт ФОП 3 групи за 2026 рік</mark></h1>
-    <p style="font-size:17px;line-height:1.65;max-width:58ch;color:var(--color-neutral-800)">Готуємо й подаємо декларацію ФОП 3 групи для всіх сфер. За IV квартал вона показує дохід за весь 2026 рік. Ми звіряємо його з уже поданими кварталами.</p>
+    <p style="font-size:17px;line-height:1.65;max-width:58ch;color:var(--color-neutral-800)">Річна декларація ФОП 3 група — це звіт за IV квартал із доходом за весь рік. Готуємо її для всіх сфер. Ви надсилаєте виписки та звіти ПРРО. Ми рахуємо дохід і податки, подаємо звіт та перевіряємо квитанцію.</p>
     <p style="margin:var(--space-6) 0 0;font-size:clamp(18px,2.4vw,24px);font-weight:700;line-height:1.9;text-transform:uppercase"><mark style="background:#ffe600;color:#111;padding:2px 8px;-webkit-box-decoration-break:clone;box-decoration-break:clone">Декларація до 9 лютого 2027 року</mark></p>
-    <div style="display:flex;flex-wrap:wrap;gap:var(--space-2);margin-top:var(--space-6)">
-      <a class="btn btn-secondary" style="background:#ffe600;border-color:#ffe600;color:#111;font-weight:700" href="https://t.me/+380930185887" target="_blank" rel="noreferrer">Написати в Telegram</a>
-      <a class="btn btn-secondary" style="background:#ffe600;border-color:#ffe600;color:#111;font-weight:700" href="viber://chat?number=380930185887">Написати у Viber</a>
-      <a class="btn btn-secondary" style="background:#ffe600;border-color:#ffe600;color:#111;font-weight:700" href="tel:+380930185887">+38 (093) 018-58-87</a>
+  </section>
+
+  <section style="border-top:1px solid var(--color-divider)">
+    <div style="max-width:1080px;margin:0 auto;padding:var(--space-8) var(--space-6)">
+      <h2 style="font-size:34px;font-weight:400;margin:0 0 var(--space-6);scroll-margin-top:90px">Річний звіт ФОП 3 група 2026: що входить</h2>
+      <p style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7">Декларація ФОП 3 група за 2026 рік показує дохід за весь рік і податки з нього. <strong>Вартість — 3000 грн.</strong></p><ul style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7"><li>перевіряємо декларації за I квартал, півріччя та 9 місяців;</li><li>рахуємо дохід наростаючим підсумком;</li><li>заповнюємо декларацію та додаток про ЄСВ за себе;</li><li>подаємо звіт і перевіряємо квитанцію про прийняття;</li><li>дивимось борги й переплати в кабінеті.</li></ul><p style="margin:var(--space-6) 0 0;font-weight:700">Напишіть нам, і ми підготуємо ваш річний звіт.</p>
     </div>
   </section>
 
   <section style="border-top:1px solid var(--color-divider)">
     <div style="max-width:1080px;margin:0 auto;padding:var(--space-8) var(--space-6)">
-      <h2 style="font-size:34px;font-weight:400;margin:0 0 var(--space-6)">Декларація ФОП 3 група: що входить</h2>
-      <p style="max-width:62ch;color:var(--color-neutral-800);line-height:1.7"><strong>Вартість — 3000 грн.</strong> Перевірка кабінету платника податків входить у ціну.</p><ul style="max-width:62ch;color:var(--color-neutral-800);line-height:1.7"><li>перевіряємо декларації за I квартал, півріччя та 9 місяців;</li><li>рахуємо дохід наростаючим підсумком за 2026 рік;</li><li>заповнюємо декларацію та додаток про ЄСВ за себе;</li><li>подаємо звіт і перевіряємо квитанцію про прийняття;</li><li>дивимось борги й переплати в кабінеті.</li></ul>
+      <h2 style="font-size:34px;font-weight:400;margin:0 0 var(--space-6);scroll-margin-top:90px">Податки ФОП 3 групи: 5% і 1%</h2>
+      <p style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7"><strong><mark style="background:#ffe600;color:#111;padding:2px 8px;-webkit-box-decoration-break:clone;box-decoration-break:clone">Єдиний податок — 5% від доходу. Військовий збір — 1% від доходу.</mark></strong></p><p style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7"><mark style="background:#ffe600;color:#111;padding:2px 8px;-webkit-box-decoration-break:clone;box-decoration-break:clone">Дохід і податки рахують наростаючим підсумком з початку року.</mark></p><ul style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7"><li>єдиний податок і військовий збір за IV квартал — до 19 лютого 2027 року;</li><li>ЄСВ за IV квартал 2026 року — до 19 січня 2027 року.</li></ul>
     </div>
   </section>
 
   <section style="border-top:1px solid var(--color-divider)">
     <div style="max-width:1080px;margin:0 auto;padding:var(--space-8) var(--space-6)">
-      <h2 style="font-size:34px;font-weight:400;margin:0 0 var(--space-6)">Строки за Податковим кодексом</h2>
-      <p style="max-width:62ch;color:var(--color-neutral-800);line-height:1.7">ФОП 3 групи звітує щокварталу. Це передбачають <a href="https://zakon.rada.gov.ua/go/2755-17" target="_blank" rel="noreferrer">п. 296.3 і пп. 49.18.2 Податкового кодексу України</a>.</p><p style="max-width:62ch;color:var(--color-neutral-800);line-height:1.7">Строк становить 40 календарних днів після кварталу. За 2026 рік останній день — 9 лютого 2027 року.</p><p style="max-width:62ch;color:var(--color-neutral-800);line-height:1.7">Наступний звіт, за I квартал 2027 року, подають до 10 травня 2027 року.</p><div style="display:flex;flex-wrap:wrap;gap:var(--space-2);margin-top:var(--space-6)">
-      <a class="btn btn-secondary" style="background:#ffe600;border-color:#ffe600;color:#111;font-weight:700" href="https://t.me/+380930185887" target="_blank" rel="noreferrer">Написати в Telegram</a>
-      <a class="btn btn-secondary" style="background:#ffe600;border-color:#ffe600;color:#111;font-weight:700" href="viber://chat?number=380930185887">Написати у Viber</a>
-      <a class="btn btn-secondary" style="background:#ffe600;border-color:#ffe600;color:#111;font-weight:700" href="tel:+380930185887">+38 (093) 018-58-87</a>
-    </div>
+      <h2 id="dohid" style="font-size:34px;font-weight:400;margin:0 0 var(--space-6);scroll-margin-top:90px">Як порахувати дохід ФОП 3 групи: схема</h2>
+      <p style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7">Дохід — головна цифра декларації. Ми не беремо її «на око», а звіряємо банк і касу.</p><div style="display:flex;flex-wrap:wrap;gap:var(--space-3);justify-content:center"><div style="border:2px solid var(--color-accent);border-radius:var(--radius-md);padding:var(--space-4);text-align:center;flex:1 1 200px;background:var(--color-surface)"><div style="font-size:13px;letter-spacing:0.1em;text-transform:uppercase;color:var(--color-accent-700)">Крок 1 · банк</div><div style="font-size:19px;font-weight:700;margin:var(--space-2) 0">Безготівка</div><div style="font-size:15px;line-height:1.5">Оплати покупців на рахунок разом із комісією еквайрингу</div></div><span style="font-size:36px;font-weight:700;align-self:center" aria-hidden="true">+</span><div style="border:2px solid var(--color-accent);border-radius:var(--radius-md);padding:var(--space-4);text-align:center;flex:1 1 200px;background:var(--color-surface)"><div style="font-size:13px;letter-spacing:0.1em;text-transform:uppercase;color:var(--color-accent-700)">Крок 2 · ПРРО</div><div style="font-size:19px;font-weight:700;margin:var(--space-2) 0">Готівка</div><div style="font-size:15px;line-height:1.5">Уся готівка за товар чи послуги за Z-звітами</div></div><span style="font-size:36px;font-weight:700;align-self:center" aria-hidden="true">−</span><div style="border:2px solid var(--color-accent);border-radius:var(--radius-md);padding:var(--space-4);text-align:center;flex:1 1 200px;background:var(--color-surface)"><div style="font-size:13px;letter-spacing:0.1em;text-transform:uppercase;color:var(--color-accent-700)">Крок 3 · перевірка</div><div style="font-size:19px;font-weight:700;margin:var(--space-2) 0">Повернення</div><div style="font-size:15px;line-height:1.5">Гроші, які ви повернули покупцям</div></div></div><div style="text-align:center;font-size:36px;line-height:1.4" aria-hidden="true">↓</div><div style="text-align:center;font-size:22px;font-weight:700"><mark style="background:#ffe600;color:#111;padding:4px 14px">ДОХІД ЗА 2026 РІК У ДЕКЛАРАЦІЮ</mark></div><h3 style="font-size:22px;font-weight:600;margin:var(--space-8) 0 var(--space-4)">Крок 1. Виписка в Приват24 для бізнесу</h3><p style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7">Вхід: <a href="https://24.privatbank.ua/" target="_blank" rel="noreferrer">Приват24 для бізнесу</a>.</p><ol style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7"><li>Відкрийте «Виписка» та оберіть рахунок ФОП.</li><li>Оберіть період «2026 рік» і вкладку «Надходження».</li><li>Натисніть «Експорт» та збережіть файл XLS.</li><li>Залиште оплати за товар і послуги. Додайте комісію еквайрингу.</li></ol><p style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7">Банк може зарахувати оплату вже без комісії. У дохід іде повна сума, яку сплатив покупець.</p><a href="/img/vypyska-privat24.png" target="_blank"><img src="/img/vypyska-privat24.png" alt="Виписка в Приват24 для бізнесу: період 2026 рік, надходження та кнопка експорту" width="1345" height="565" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid var(--color-divider);border-radius:var(--radius-md)"></a><p style="font-size:13px;color:var(--color-neutral-600);margin:var(--space-2) 0 0">Дані клієнта приховані. Натисніть, щоб збільшити.</p><h3 style="font-size:22px;font-weight:600;margin:var(--space-8) 0 var(--space-4)">Крок 2. ПРРО в Електронному кабінеті платника</h3><p style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7">Вхід: <a href="https://cabinet.tax.gov.ua/" target="_blank" rel="noreferrer">Електронний кабінет платника податків</a>.</p><ol style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7"><li>Відкрийте «Програмний РРО» → «Дані РРО» → «Зведені звіти».</li><li>Оберіть фіскальний номер і дати 2026 року, натисніть «Пошук».</li><li>Натисніть «Експорт в Excel».</li><li>Візьміть готівкові продажі та відніміть повернення.</li></ol><p style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7">Безготівку з ПРРО вдруге не додаємо: вона вже є в банку. Ми лише звіряємо ці дві суми.</p><a href="/img/zvity-prro-kabinet.png" target="_blank"><img src="/img/zvity-prro-kabinet.png" alt="Зведені звіти ПРРО в Електронному кабінеті: готівкова сума та експорт в Excel" width="1350" height="510" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid var(--color-divider);border-radius:var(--radius-md)"></a><p style="font-size:13px;color:var(--color-neutral-600);margin:var(--space-2) 0 0">Дані клієнта приховані. Натисніть, щоб збільшити.</p><h3 style="font-size:22px;font-weight:600;margin:var(--space-8) 0 var(--space-4)">Приклад: дохід і податки наростаючим підсумком</h3><p style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7">Дохід у декларації рахують з 1 січня, а не лише за IV квартал. Податки теж рахують за весь рік. Потім віднімають нараховане за 9 місяців.</p><div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%;max-width:720px;font-variant-numeric:lining-nums"><thead><tr><th style="text-align:left">Умовні цифри</th><th>За рік</th><th>За 9 місяців</th><th>До сплати за IV квартал</th></tr></thead><tbody><tr><td>Дохід</td><td>1 200 000</td><td>900 000</td><td>—</td></tr><tr><td>Єдиний податок 5%</td><td>60 000</td><td>45 000</td><td><strong>15 000 грн</strong></td></tr><tr><td>Військовий збір 1%</td><td>12 000</td><td>9 000</td><td><strong>3 000 грн</strong></td></tr></tbody></table></div><h3 style="font-size:22px;font-weight:600;margin:var(--space-8) 0 var(--space-4)">Що ще перевіряє бухгалтер</h3><ul style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7"><li>власні кошти та перекази між своїми рахунками не є доходом;</li><li>позики й помилкові перекази потрібно підтвердити документами;</li><li>дохід за 9 місяців збігається з поданою декларацією.</li></ul><p style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7"><strong>Податковий кодекс України:</strong></p><ul style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7"><li><a href="https://zakon.rada.gov.ua/go/2755-17" target="_blank" rel="noreferrer">стаття 292</a> — що входить у дохід і що не входить;</li><li><a href="https://zakon.rada.gov.ua/go/2755-17" target="_blank" rel="noreferrer">стаття 296</a> — облік і декларація платника єдиного податку;</li><li><a href="https://zakon.rada.gov.ua/go/2755-17" target="_blank" rel="noreferrer">стаття 49</a> — строки подання декларацій.</li></ul><p style="margin:var(--space-6) 0 0;font-weight:700">Не хочете рахувати самі? Надішліть виписки, і ми порахуємо дохід.</p>
     </div>
   </section>
 
   <section style="border-top:1px solid var(--color-divider)">
     <div style="max-width:1080px;margin:0 auto;padding:var(--space-8) var(--space-6)">
-      <h2 style="font-size:34px;font-weight:400;margin:0 0 var(--space-6)">Платежі ФОП 3 групи</h2>
-      <ul style="max-width:62ch;color:var(--color-neutral-800);line-height:1.7"><li>єдиний податок — 5% від доходу, за IV квартал до 19 лютого 2027 року;</li><li>військовий збір — 1% від доходу, у той самий строк;</li><li>ЄСВ за IV квартал 2026 року — до 19 січня 2027 року.</li></ul><p style="max-width:62ch;color:var(--color-neutral-800);line-height:1.7">Перед декларацією звіряємо, чи всі платежі зараховані.</p>
+      <h2 id="samomu" style="font-size:34px;font-weight:400;margin:0 0 var(--space-6);scroll-margin-top:90px">Як подати декларацію ФОП 3 групи самому</h2>
+      <p style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7">Потрібні електронний підпис і порахований дохід. Увійдіть в <a href="https://cabinet.tax.gov.ua/" target="_blank" rel="noreferrer">Електронний кабінет платника податків</a>.</p><h3 style="font-size:22px;font-weight:600;margin:var(--space-8) 0 var(--space-4)">Крок 1. Відкрийте введення звітності</h3><ol style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7"><li>У меню оберіть «Введення звітності».</li><li>Вкажіть 2026 рік і період «Рік».</li><li>Натисніть «Створити».</li></ol><a href="/img/podaty-1-vvedennya.png" target="_blank"><img src="/img/podaty-1-vvedennya.png" alt="Електронний кабінет: введення звітності за 2026 рік і кнопка Створити" width="1346" height="209" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid var(--color-divider);border-radius:var(--radius-md)"></a><h3 style="font-size:22px;font-weight:600;margin:var(--space-8) 0 var(--space-4)">Крок 2. Оберіть форму F0103309</h3><ol style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7"><li>У списку типів звітності оберіть «F01 Прибуток».</li><li>Натисніть декларацію F0103309 для третьої групи.</li><li>Граничний термін у кабінеті — 09.02.2027.</li></ol><a href="/img/podaty-3gr-2-forma.png" target="_blank"><img src="/img/podaty-3gr-2-forma.png" alt="Вибір форми F0103309 декларації ФОП 3 групи" width="1346" height="354" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid var(--color-divider);border-radius:var(--radius-md)"></a><h3 style="font-size:22px;font-weight:600;margin:var(--space-8) 0 var(--space-4)">Крок 3. Додайте додаток про ЄСВ</h3><ol style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7"><li>Стан документа — «звітний документ».</li><li>Перевірте код податкової інспекції.</li><li>Можна позначити «Заповнити на основі даних ДПС». Цифри все одно перевірте.</li><li>Позначте Додаток 1 (F0133109) про єдиний внесок.</li><li>Додаток 2 потрібен лише за наявності сільськогосподарської землі.</li><li>Натисніть «Створити».</li></ol><a href="/img/podaty-3gr-3-dodatky.png" target="_blank"><img src="/img/podaty-3gr-3-dodatky.png" alt="Створення декларації ФОП 3 групи з Додатком 1 про ЄСВ" width="1346" height="491" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid var(--color-divider);border-radius:var(--radius-md)"></a><h3 style="font-size:22px;font-weight:600;margin:var(--space-8) 0 var(--space-4)">Крок 4. Обов’язкова перевірка податкової та адреси</h3><p style="max-width:68ch;font-size:19px;font-weight:700;line-height:1.7"><mark style="background:#ffe600;color:#111;padding:2px 8px;-webkit-box-decoration-break:clone;box-decoration-break:clone">Обов’язково перевірте, що вказані правильні податкова та юридична адреса.</mark></p><ol style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7"><li>Рядок 4 — ваша податкова інспекція.</li><li>Рядок 6 — ваша податкова адреса.</li><li>Звірте їх із юридичною адресою в реєстрі (ЄДР).</li><li>Перевірте ПІБ, податковий номер, телефон, КВЕДи та кількість працівників.</li></ol><a href="/img/podaty-3gr-4-perevirka.png" target="_blank"><img src="/img/podaty-3gr-4-perevirka.png" alt="Перевірка податкової інспекції та адреси в декларації ФОП 3 групи" width="1346" height="474" loading="lazy" style="display:block;width:100%;height:auto;border:1px solid var(--color-divider);border-radius:var(--radius-md)"></a><h3 style="font-size:22px;font-weight:600;margin:var(--space-8) 0 var(--space-4)">Крок 5. Заповніть, підпишіть і відправте</h3><ol style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7"><li>Впишіть дохід з початку року та перевірте суми податків.</li><li>Заповніть Додаток 1.</li><li>Натисніть «Зберегти», потім перевірте помилки.</li><li>Підпишіть декларацію та додаток.</li><li>Відправте й дочекайтеся квитанції про прийняття.</li></ol><p style="margin:var(--space-6) 0 0;font-size:19px;font-weight:700">Якщо ви самі не розібралися — звертайтесь до нас.</p>
     </div>
   </section>
 
   <section style="border-top:1px solid var(--color-divider)">
     <div style="max-width:1080px;margin:0 auto;padding:var(--space-8) var(--space-6)">
-      <h2 style="font-size:34px;font-weight:400;margin:0 0 var(--space-6)">Ліміт доходу 3 групи</h2>
-      <p style="max-width:62ch;color:var(--color-neutral-800);line-height:1.7">У 2026 році ліміт доходу — 10 091 049 грн. Кількість працівників не обмежена. Якщо є працівники, окремо подають податковий розрахунок.</p><p style="max-width:62ch;color:var(--color-neutral-800);line-height:1.7">Докладніше читайте в статті <a href="/blog/limit-dokhodu/">про ліміт доходу ФОП</a>.</p>
+      <h2 style="font-size:34px;font-weight:400;margin:0 0 var(--space-6);scroll-margin-top:90px">Строки за Податковим кодексом</h2>
+      <p style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7">ФОП 3 групи звітує щокварталу. Це передбачають <a href="https://zakon.rada.gov.ua/go/2755-17" target="_blank" rel="noreferrer">п. 296.3 і пп. 49.18.2 Податкового кодексу України</a>.</p><p style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7">За 2026 рік останній день — 9 лютого 2027 року. За I квартал 2027 року — 10 травня 2027 року.</p><p style="margin:var(--space-6) 0 0;font-weight:700">Надішліть виписки зараз, щоб встигнути до строку.</p>
     </div>
   </section>
 
   <section style="border-top:1px solid var(--color-divider)">
     <div style="max-width:1080px;margin:0 auto;padding:var(--space-8) var(--space-6)">
-      <h2 style="font-size:34px;font-weight:400;margin:0 0 var(--space-6)">Що надіслати</h2>
-      <ul style="max-width:62ch;color:var(--color-neutral-800);line-height:1.7"><li>виписки з банківських рахунків за 2026 рік;</li><li>подані квартальні декларації та квитанції;</li><li>звіти ПРРО та платіжних сервісів;</li><li>квитанції про сплату податків і ЄСВ.</li></ul><p style="max-width:62ch;color:var(--color-neutral-800);line-height:1.7">Стан розрахунків можна переглянути в <a href="https://cabinet.tax.gov.ua/" target="_blank" rel="noreferrer">Електронному кабінеті платника податків</a>. У вас 2 група? Дивіться <a href="/zvit-fop-2-grupy/">звіт ФОП 2 групи</a>.</p>
+      <h2 style="font-size:34px;font-weight:400;margin:0 0 var(--space-6);scroll-margin-top:90px">Ліміт доходу 3 групи</h2>
+      <p style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7">У 2026 році ліміт доходу — 10 091 049 грн. Кількість працівників не обмежена. Якщо є працівники, окремо подають податковий розрахунок.</p><p style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7">Докладніше читайте в статті <a href="/blog/limit-dokhodu/">про ліміт доходу ФОП</a>.</p>
     </div>
   </section>
 
   <section style="border-top:1px solid var(--color-divider)">
     <div style="max-width:1080px;margin:0 auto;padding:var(--space-8) var(--space-6)">
-      <h2 style="font-size:34px;font-weight:400;margin:0 0 var(--space-6)">Питання й відповіді</h2>
-      <h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Коли подавати декларацію ФОП 3 групи за 2026 рік?</h3><p style="margin:0 0 var(--space-6);max-width:62ch;color:var(--color-neutral-800)">До 9 лютого 2027 року, за IV квартал.</p>
-      <h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Чи подають окрему річну декларацію?</h3><p style="margin:0 0 var(--space-6);max-width:62ch;color:var(--color-neutral-800)">Ні. Декларація за IV квартал показує дохід за весь рік.</p>
-      <h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Що робити, якщо пропустили квартал?</h3><p style="margin:0 0 var(--space-6);max-width:62ch;color:var(--color-neutral-800)">Напишіть нам. Перевіримо кабінет і квитанції та підкажемо порядок дій.</p>
-      <h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Чи потрібен звіт, якщо доходу не було?</h3><p style="margin:0 0 var(--space-6);max-width:62ch;color:var(--color-neutral-800)">Так. Нульову декларацію теж треба подати.</p>
-      <h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Чи можна подати звіт раніше крайньої дати?</h3><p style="margin:0 0 var(--space-6);max-width:62ch;color:var(--color-neutral-800)">Так. Подати можна одразу після закінчення кварталу. Тоді залишається час перевірити квитанцію та за потреби виправити помилку до завершення строку.</p>
-      <h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Скільки коштує звіт ФОП 3 групи?</h3><p style="margin:0 0 var(--space-6);max-width:62ch;color:var(--color-neutral-800)">3000 грн разом із перевіркою кабінету платника податків.</p>
-      
+      <h2 style="font-size:34px;font-weight:400;margin:0 0 var(--space-6);scroll-margin-top:90px">Що надіслати</h2>
+      <ul style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7"><li>виписки з банківських рахунків за 2026 рік;</li><li>подані квартальні декларації та квитанції;</li><li>звіти ПРРО та платіжних сервісів;</li><li>квитанції про сплату податків і ЄСВ.</li></ul><p style="max-width:68ch;color:var(--color-neutral-800);line-height:1.7">У вас 2 група? Дивіться <a href="/zvit-fop-2-grupy/">звіт ФОП 2 групи</a>.</p><p style="margin:var(--space-6) 0 0;font-weight:700">Надішліть перелічені документи в Telegram.</p>
     </div>
   </section>
 
   <section style="border-top:1px solid var(--color-divider)">
     <div style="max-width:1080px;margin:0 auto;padding:var(--space-8) var(--space-6)">
-      <h2 style="font-size:34px;font-weight:400;margin:0 0 var(--space-6)">Замовити звіт ФОП 3 групи</h2>
-      <p style="max-width:62ch;color:var(--color-neutral-800);line-height:1.7">Напишіть, чим займаєтесь. Скажемо, які документи надіслати.</p><div style="display:flex;flex-wrap:wrap;gap:var(--space-2);margin-top:var(--space-6)">
-      <a class="btn btn-secondary" style="background:#ffe600;border-color:#ffe600;color:#111;font-weight:700" href="https://t.me/+380930185887" target="_blank" rel="noreferrer">Написати в Telegram</a>
-      <a class="btn btn-secondary" style="background:#ffe600;border-color:#ffe600;color:#111;font-weight:700" href="viber://chat?number=380930185887">Написати у Viber</a>
-      <a class="btn btn-secondary" style="background:#ffe600;border-color:#ffe600;color:#111;font-weight:700" href="tel:+380930185887">+38 (093) 018-58-87</a>
-    </div>
+      <h2 style="font-size:34px;font-weight:400;margin:0 0 var(--space-6);scroll-margin-top:90px">Питання й відповіді</h2>
+      <h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Коли подавати декларацію ФОП 3 група за 2026 рік?</h3><p style="margin:0 0 var(--space-6);max-width:62ch;color:var(--color-neutral-800)">Декларацію за 2026 рік треба подати до 9 лютого 2027 року включно. Це сорок календарних днів після закінчення четвертого кварталу. Єдиний податок і військовий збір сплачують пізніше, до 19 лютого. Не відкладайте на останній день, щоб устигнути отримати квитанцію та за потреби виправити помилку.</p><h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Чи подають окрему річну декларацію?</h3><p style="margin:0 0 var(--space-6);max-width:62ch;color:var(--color-neutral-800)">Ні, окремої форми за рік для третьої групи немає. Річною є декларація за четвертий квартал: у ній показують дохід з першого січня по тридцять перше грудня наростаючим підсумком. У кабінеті це форма F0103309 з періодом «рік». До неї додають відомості про єдиний внесок за себе.</p><h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Що означає наростаючий підсумок?</h3><p style="margin:0 0 var(--space-6);max-width:62ch;color:var(--color-neutral-800)">У кожній наступній декларації показують дохід з початку року, а не за один квартал. Так само рахують і податки. Щоб знайти суму до сплати за четвертий квартал, від податку за рік віднімають податок, уже нарахований за дев’ять місяців. Тому помилка в попередньому кварталі впливає на річну суму.</p><h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Які податки сплачує ФОП 3 групи?</h3><p style="margin:0 0 var(--space-6);max-width:62ch;color:var(--color-neutral-800)">ФОП третьої групи без ПДВ сплачує 5% єдиного податку та 1% військового збору від доходу. Обидва платежі сплачують щокварталу, протягом десяти днів після граничного строку декларації. Окремо щокварталу платять єдиний соціальний внесок за себе, навіть якщо доходу в цьому періоді не було.</p><h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Чи потрібен звіт, якщо доходу не було?</h3><p style="margin:0 0 var(--space-6);max-width:62ch;color:var(--color-neutral-800)">Так, декларацію треба подати навіть без доходу. Якщо в попередніх кварталах доходу теж не було, у ній будуть нулі, але відомості про єдиний внесок за себе все одно показують. Перед поданням перевірте кабінет платника: там видно борги, переплати та квитанції за вже подані декларації.</p><h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Що буде, якщо подати звіт із запізненням?</h3><p style="margin:0 0 var(--space-6);max-width:62ch;color:var(--color-neutral-800)">За неподання або несвоєчасне подання декларації передбачений штраф 340 грн за пунктом 120.1 Податкового кодексу. Якщо таке порушення повториться протягом року, штраф становить 1020 грн. За прострочену сплату податку є окремі санкції, тому перевіряйте і строк подання, і строк оплати.</p><h3 style="font-size:19px;font-weight:600;margin:0 0 var(--space-2)">Скільки коштує річний звіт ФОП 3 група?</h3><p style="margin:0 0 var(--space-6);max-width:62ch;color:var(--color-neutral-800)">Підготовка та подання декларації за 2026 рік коштує 3000 грн. У цю суму входить перевірка кабінету платника податків: борги, переплати, раніше подані декларації та листи від податкової. Напишіть, чим ви займаєтесь і скільки маєте рахунків, а ми скажемо, які документи надіслати.</p>
     </div>
   </section>
+
+  </div>
+  <aside class="zv-aside">
+    <div class="zv-card">
+      <p class="zv-title">Річний звіт ФОП 3 групи з аудитом</p>
+      <p class="zv-price">3000 грн</p>
+      <a class="btn zv-btn" href="https://t.me/+380930185887" target="_blank" rel="noreferrer">Подати звіт</a>
+      <p class="zv-note">Якщо ви самі не розібралися — звертайтесь до нас.</p>
+      <p class="zv-note"><a href="#samomu">Як подати звіт самому</a></p>
+    </div>
+  </aside>
+</div>
 </main>
+<style>
+  .zv-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;max-width:1280px;margin:0 auto}
+  .zv-aside{padding:var(--space-8) var(--space-6) var(--space-8) 0}
+  .zv-card{position:sticky;top:96px;border:2px solid #ffe600;border-radius:var(--radius-md);background:var(--color-surface);padding:var(--space-6);text-align:center}
+  .zv-title{margin:0;font-weight:700;font-size:18px;line-height:1.4}
+  .zv-price{margin:var(--space-3) 0;font-size:34px;font-weight:700;font-variant-numeric:lining-nums}
+  .zv-content td,.zv-content th{border:1px solid var(--color-divider);padding:8px 10px;text-align:right}
+  .zv-content td:first-child{text-align:left}
+  .zv-btn{display:block;background:#ffe600;border:1px solid #ffe600;color:#111;font-size:24px;font-weight:700;padding:18px 12px}
+  .zv-note{margin:var(--space-4) 0 0;font-size:15px;line-height:1.5}
+  @media (max-width:900px){
+    .zv-layout{display:block;padding-bottom:110px}
+    .zv-aside{padding:0}
+    .zv-card{position:fixed;top:auto;left:0;right:0;bottom:0;z-index:50;border-width:2px 0 0;border-radius:0;padding:8px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .zv-title,.zv-note{display:none}
+    .zv-price{margin:0;font-size:24px}
+    .zv-content td,.zv-content th{border:1px solid var(--color-divider);padding:8px 10px;text-align:right}
+  .zv-content td:first-child{text-align:left}
+  .zv-btn{flex:1;font-size:20px;padding:12px}
+  }
+</style>
 </Base>
